@@ -1,1 +1,1 @@
-# ** Яндекс Тренировки. ML‑забег. Reinforcement Learning**
+# **Яндекс Тренировки. ML‑забег. Reinforcement Learning 🤖**
